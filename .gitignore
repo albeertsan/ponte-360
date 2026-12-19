@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+src/*.png
+src/preview.gif
+src/ui-test-*
+src/lib/netstandard2.0/XboxTest.exe
+Thumbs.db
+Desktop.ini
