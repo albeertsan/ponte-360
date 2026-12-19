@@ -1,0 +1,99 @@
+PONTE 360   |   Guia rápido                               Windows x64
+=====================================================================
+
+Conectar e jogar
+----------------
+1. Conecte o controle por USB ou Bluetooth e abra “Ponte 360.exe”.
+   Na tela “Controle”, aperte um botão e confira a resposta no desenho.
+2. Se o controle já usa XInput, abra o jogo diretamente. Nesse modo,
+   o Ponte 360 só mostra os comandos e não cria um segundo controle.
+3. Para um controle HID, clique em “Ativar Xbox”. Se aparecer “Instalar
+   driver e ativar Xbox”, clique nesse botão e confirme o pedido do Windows
+   (UAC). O Xbox 360 virtual é ativado assim que o driver é detectado.
+   Depois, abra o jogo pela Steam.
+
+O Ponte 360 detecta controles HID que o Windows vê como joysticks ou
+gamepads. Inclui suporte a DualShock 4, DualSense e modelos compatíveis.
+Use um controle por vez. Escolha qual usar em “Mais opções”. Dispositivos
+com protocolo próprio podem precisar do driver do fabricante.
+
+Você pode ativar o Xbox antes de conectar o controle HID. Enquanto o
+controle físico estiver desconectado, o Xbox virtual fica em repouso.
+
+Durante o jogo
+--------------
+O X da janela mantém o Ponte 360 em segundo plano. Para reabrir, clique
+no ícone perto do relógio ou execute “Ponte 360.exe” de novo. Se o ícone
+estiver oculto, clique na seta da bandeja. Para encerrar, clique com o
+botão direito no ícone e escolha a opção de sair.
+
+O nível da bateria aparece quando o controle ou o Windows informa a
+carga. Em alguns modelos, a leitura é aproximada ou aparece por faixas.
+“Bateria —” indica que o nível não foi informado.
+
+Ao apertar LB ou RB, o desenho vira para o lado pressionado. LT e RT
+inclinam o controle conforme a pressão. Ao soltar, ele volta ao centro.
+Esse efeito é visual e não altera os comandos enviados ao jogo.
+
+Calibração guiada do controle HID
+---------------------------------
+1. Em “Controle”, clique em “Calibrar controle”. Solte os analógicos e os
+   gatilhos para medir o centro. O assistente avança automaticamente.
+2. Gire o analógico que aparece destacado até as bordas. O assistente
+   pula as etapas dos eixos e gatilhos ausentes.
+3. Pressione os dois gatilhos até o fim e solte. Para ignorar essa etapa,
+   escolha “Pular gatilhos”.
+4. Confira o resultado e clique em “Salvar calibração”. Se cancelar,
+   a calibração anterior permanece.
+
+Mais opções
+-----------
+Clique em “Mais opções” no alto da janela para escolher o controle,
+trocar de perfil, acessar “Como usar” ou ajustar os comandos.
+• Use ••• ao lado do perfil, digite outro nome e escolha “Criar cópia”.
+  Selecione manualmente o perfil de cada jogo. Um perfil fica ativo por vez.
+• O mapeamento inicial é automático. Para trocar o esquema, abra
+  “Mapeamento”, escolha “PlayStation”, “ABXY” ou “Android” e clique em
+  “Aplicar”. Isso redefine os botões, os eixos e os limites desse perfil.
+  No esquema PlayStation, cruz vira A, círculo vira B, quadrado vira X e
+  triângulo vira Y. L1 e R1 viram LB e RB. L2 e R2 viram LT e RT.
+• Para ajustar um comando, clique na lupa ao lado dele e aperte o botão
+  físico desejado. Se ele já estiver atribuído, o Ponte 360 troca as duas
+  associações. A lista permite usar um botão em vários comandos.
+• LS e RS são os cliques dos analógicos. LS X, LS Y, RS X e RS Y são os
+  eixos. Se LT ou RT funcionar como botão, atribua o botão físico ao
+  gatilho correspondente em “Mapeamento”.
+• Em “Ajustes finos”, aumente a zona morta se o analógico se mover sozinho.
+  Sensibilidade acima de 100% aumenta a resposta perto do centro. Você
+  também pode inverter eixos ou restaurar os ajustes padrão.
+
+Os perfis são salvos por modelo em arquivos XML na pasta
+%LOCALAPPDATA%\Ponte 360\Perfis. Para transferi-los, encerre o Ponte 360
+pelo ícone da bandeja antes de copiar os arquivos.
+
+Steam
+-----
+Se o jogo registrar o mesmo comando duas vezes, selecione o Xbox virtual
+no jogo. Se o problema continuar, vá à Biblioteca da Steam, clique com o
+botão direito no jogo e abra Propriedades › Controle. Experimente
+desativar a Entrada Steam só para esse jogo enquanto usa o Xbox virtual.
+
+Driver do Xbox virtual
+----------------------
+O Ponte 360 inclui o instalador oficial assinado do ViGEmBus 1.22.0 e
+confere o SHA-256 antes de executá-lo. Só a instalação do driver pede
+acesso de administrador. O PC não reinicia automaticamente. Se o Windows
+pedir, salve o trabalho, reinicie e abra o Ponte 360 de novo.
+
+O ViGEmBus foi arquivado em 2023. A versão 1.22.0 foi a última publicada.
+Para remover o driver, abra Configurações › Aplicativos › Aplicativos
+instalados (no Windows 10, Aplicativos e recursos). Procure “Nefarius
+Virtual Gamepad Emulation Bus Driver” e clique em “Desinstalar”.
+Isso remove o driver do sistema inteiro.
+
+Versão 1.5   |   Windows 10/11 x64 com .NET Framework 4.8
+O “Ponte 360.exe” não tem assinatura digital de editor. O instalador do
+ViGEmBus incluído nele tem assinatura digital.
+O controle físico continua visível. Esta versão não oferece vibração.
+O código-fonte, os testes e as licenças acompanham a entrega em arquivo
+separado.
